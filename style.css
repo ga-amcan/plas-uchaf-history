@@ -72,6 +72,8 @@ blockquote{margin:0;font:clamp(25px,3.2vw,38px)/1.25 "EB Garamond","IM Fell DW P
 .ev b{font:25px/1.1 "EB Garamond","IM Fell DW Pica",Georgia,serif}.ev p{margin:0}
 ol.src{columns:2;column-gap:56px;padding-left:2em;font-size:15.5px;line-height:1.45}
 ol.src li{break-inside:avoid;margin-bottom:11px;overflow-wrap:anywhere}ol.src li:target{background:var(--pale);outline:6px solid var(--pale)}
+.fields{border-collapse:collapse;width:100%;margin:0 0 1em}.fields th,.fields td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-top:1px solid var(--line)}.fields th{font-size:15px;border-top:0;color:var(--soft)}
+figure img{margin-bottom:10px}
 .todo{border:3px solid var(--deep);padding:20px 24px;background:var(--bg);color:var(--ink)}
 .ask li{margin-bottom:.7em}
 footer{background:var(--deep);color:#dcebe7;padding:30px max(5vw,18px);font-size:16px}footer>*{max-width:1160px;margin:0 auto .5em}
