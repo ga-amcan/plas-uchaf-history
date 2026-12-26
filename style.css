@@ -22,7 +22,7 @@ header.site{background:var(--deep);color:#fff;display:flex;flex-wrap:wrap;align-
 header.site a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 .name{font:26px "EB Garamond","IM Fell DW Pica",Georgia,serif}
 nav{display:flex;flex-wrap:wrap;gap:0 20px;font-size:16px}
-nav a{border-bottom:3px solid transparent}nav a:hover{text-decoration:underline}nav a[aria-current]{border-color:var(--straw)}
+nav a{border-bottom:3px solid transparent}.flag{width:24px;height:18px;margin-right:8px;border-radius:2px}nav a:hover{text-decoration:underline}nav a[aria-current]{border-color:var(--straw)}
 .hero{background:var(--deep);color:#fff;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
 .hero .say{align-self:center;padding:36px 4vw 28px max(5vw,18px,calc((100vw - 1160px)/2))}
 .hero img{width:100%;height:100%;min-height:460px;max-height:640px;object-fit:cover}
